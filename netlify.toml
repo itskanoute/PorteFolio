@@ -1,0 +1,9 @@
+# Dépôt Git = dossier site/ (racine Netlify = racine du projet Vite)
+[build]
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
