@@ -1,4 +1,11 @@
-# React + Vite
+# Portfolio — Coumba Kanouté (Vite + React)
+
+## Déploiement Netlify
+
+- **Depuis GitHub (recommandé)** : connecter le dépôt dont la racine **est** ce dossier `site`. Laisser **« Base directory » vide** dans Netlify. Commande : `npm ci && npm run build`, dossier de publication : **`dist`** (déjà défini dans `netlify.toml`).
+- **Glisser-déposer** : exécuter `npm run build` puis envoyer **uniquement** le contenu du dossier **`dist`** (une vingtaine de fichiers). **Ne pas** glisser tout le dossier `site` : il contient `node_modules` (milliers de fichiers) et n’est pas fait pour être uploadé tel quel.
+
+---
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 

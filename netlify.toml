@@ -1,4 +1,5 @@
-# Dépôt Git = dossier site/ (racine Netlify = racine du projet Vite)
+# Dépôt Git : racine = ce dossier (projet Vite). Netlify ne publie que dist/ après le build.
+# Déploiement manuel : glisser uniquement le dossier dist/ après "npm run build", pas tout "site/".
 [build]
   command = "npm ci && npm run build"
   publish = "dist"

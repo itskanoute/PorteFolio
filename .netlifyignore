@@ -1,0 +1,5 @@
+# Ne jamais envoyer dépendances / caches à Netlify (évite des centaines de fichiers inutiles)
+node_modules
+.git
+.vite
+**/.cache
